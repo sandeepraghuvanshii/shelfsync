@@ -42,7 +42,7 @@ server.js
 Clone repository:
 
 ```bash
-git clone https://github.com/your-username/ShelfSync.git
+git clone https://github.com/sandeepraghuvanshii/ShelfSync.git
 cd ShelfSync
 ```
 

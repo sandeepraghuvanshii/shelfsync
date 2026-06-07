@@ -79,7 +79,7 @@ nodemon server.js
 #### Register User
 
 ```http
-POST /register
+POST /api/auth/register
 ```
 
 Body:
@@ -95,13 +95,13 @@ Body:
 #### Login User
 
 ```http
-POST /login
+POST /api/auth/login
 ```
 
 #### Get Logged In User
 
 ```http
-GET /get-me
+GET /api/auth/get-me
 ```
 
 ### Book Routes
@@ -109,7 +109,7 @@ GET /get-me
 #### Add Book
 
 ```http
-POST /book
+POST /api/user/book
 ```
 
 Body:
@@ -124,13 +124,13 @@ Body:
 #### Get User Books
 
 ```http
-GET /books
+GET /api/user/books
 ```
 
 #### Delete Book
 
 ```http
-DELETE /book/:id
+DELETE /api/user/book/:id
 ```
 
 ## Author
